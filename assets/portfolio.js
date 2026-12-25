@@ -1,6 +1,7 @@
 (() => {
   const copy = {
     ar: {
+      siteTitle:"صفحة تعريفية لمشروعك",
       skip:"تجاوز إلى المحتوى",
       navOffer:"الباقة",navWork:"النماذج",navHow:"طريقة العمل",navFaq:"الأسئلة",navDigital:"خدمات الملفات",navContact:"تواصل",headerCta:"ناقش مشروعك",
       eyebrow:"تطوير ويب مستقل · تلمسان، الجزائر",
@@ -52,6 +53,7 @@
       officeNote:"لا أغيّر الأرقام أو الحقائق ولا أضيف معلومات غير موجودة. لا أتعامل مع كلمات المرور أو البيانات البنكية أو الملفات الطبية والسرية."
     },
     fr: {
+      siteTitle:"Page de présentation pour votre activité",
       skip:"Aller au contenu",
       navOffer:"Offre",navWork:"Démonstrations",navHow:"Méthode",navFaq:"FAQ",navDigital:"Documents",navContact:"Contact",headerCta:"Parler du projet",
       eyebrow:"Développement web indépendant · Tlemcen, Algérie",
@@ -103,6 +105,7 @@
       officeNote:"Je ne modifie pas les chiffres ou les faits et n'ajoute pas d'informations inexistantes. Aucun mot de passe, donnée bancaire ou dossier médical/confidentiel."
     },
     en: {
+      siteTitle:"A presentation page for your business",
       skip:"Skip to content",
       navOffer:"Offer",navWork:"Demos",navHow:"Process",navFaq:"FAQ",navDigital:"Documents",navContact:"Contact",headerCta:"Discuss a project",
       eyebrow:"Independent web development · Tlemcen, Algeria",
