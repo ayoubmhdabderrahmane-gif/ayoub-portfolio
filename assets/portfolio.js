@@ -48,7 +48,7 @@
       offerPageTitle:"صفحة تعريفية لنشاطك",offerPageLead:"صفحة واحدة تجمع أهم ما يحتاج العميل معرفته عن نشاطك وتسهّل عليه الوصول إليك.",
       offerPageMore:"تشمل الباقة حتى 6 أقسام، العربية والفرنسية، تجربة متجاوبة، معرض صور بسيط، أزرار تواصل، وجولة تعديل واحدة.",
       offerPageStart:"اطلب عرضك",backHome:"الرئيسية",officePageTitle:"خدمات ترتيب الملفات والبيانات",officePageLead:"مهام مكتبية رقمية محددة، تُراجع قبل البدء ويُتفق على نطاقها وسعرها بوضوح.",
-      office1:"تنسيق مستندات Word",office2:"تنظيم جداول Excel الأساسية",office3:"إدخال البيانات ومراجعة الاتساق",office4:"تنظيم محتوى PDF القابل للاستخراج",
+      office1:"تنسيق مستندات Word",office2:"تنظيم جداول Excel الأساسية",office3:"إدخال البيانات ومراجعة الاتساق",office4:"تنظيم محتوى PDF القابل للاستخراج",officePriceLabel:"طريقة التسعير",officePriceText:"أراجع نوع الملف وحجمه والمطلوب، ثم أحدد السعر والموعد قبل البدء. لا يبدأ العمل قبل موافقتك.",officeProcessLabel:"طريقة العمل",officeProcessText:"معاينة المهمة، اتفاق على النطاق والسعر، ثم تنفيذ ومراجعة وتسليم.",officePrivacyLabel:"الخصوصية والحدود",officePrivacyText:"أرسل ملفات تملك حق مشاركتها فقط. لا ترسل كلمات مرور أو بيانات بنكية أو طبية أو معلومات سرية.",officeCTA:"أرسل وصف المهمة",
       officeNote:"لا أغيّر الأرقام أو الحقائق ولا أضيف معلومات غير موجودة. لا أتعامل مع كلمات المرور أو البيانات البنكية أو الملفات الطبية والسرية."
     },
     fr: {
@@ -99,7 +99,7 @@
       offerPageTitle:"Page de présentation pour votre activité",offerPageLead:"Une page qui rassemble les informations essentielles de votre activité et facilite le contact.",
       offerPageMore:"L'offre comprend jusqu'à 6 sections, arabe et français, design responsive, galerie simple, boutons de contact et une série de corrections.",
       offerPageStart:"Demander l'offre",backHome:"Accueil",officePageTitle:"Organisation de documents et de données",officePageLead:"Des tâches bureautiques numériques définies, examinées et chiffrées avant le début.",
-      office1:"Mise en forme de documents Word",office2:"Organisation de tableaux Excel simples",office3:"Saisie et vérification de cohérence",office4:"Organisation de contenu PDF extractible",
+      office1:"Mise en forme de documents Word",office2:"Organisation de tableaux Excel simples",office3:"Saisie et vérification de cohérence",office4:"Organisation de contenu PDF extractible",officePriceLabel:"Tarification",officePriceText:"J'examine le type de fichier, son volume et le travail demandé, puis je précise le prix et le délai avant de commencer. Rien ne démarre sans votre accord.",officeProcessLabel:"Méthode de travail",officeProcessText:"Examen de la demande, accord sur le périmètre et le prix, puis réalisation, vérification et livraison.",officePrivacyLabel:"Confidentialité et limites",officePrivacyText:"Envoyez uniquement des fichiers que vous êtes autorisé à partager. N'envoyez pas de mots de passe, données bancaires, médicales ou confidentielles.",officeCTA:"Décrire la tâche",
       officeNote:"Je ne modifie pas les chiffres ou les faits et n'ajoute pas d'informations inexistantes. Aucun mot de passe, donnée bancaire ou dossier médical/confidentiel."
     },
     en: {
@@ -150,7 +150,7 @@
       offerPageTitle:"A presentation page for your business",offerPageLead:"One page that gathers the essential information about your business and makes contact easier.",
       offerPageMore:"The package includes up to 6 sections, Arabic and French, responsive design, simple gallery, contact buttons and one revision round.",
       offerPageStart:"Request the package",backHome:"Home",officePageTitle:"Document and data organisation",officePageLead:"Defined digital office tasks, reviewed and priced before work begins.",
-      office1:"Word document formatting",office2:"Basic Excel table organisation",office3:"Data entry and consistency checks",office4:"Organising extractable PDF content",
+      office1:"Word document formatting",office2:"Basic Excel table organisation",office3:"Data entry and consistency checks",office4:"Organising extractable PDF content",officePriceLabel:"Pricing",officePriceText:"I review the file type, size and requested work, then confirm the price and timeframe before starting. No work begins without your approval.",officeProcessLabel:"How it works",officeProcessText:"Review the task, agree on scope and price, then complete, check and deliver.",officePrivacyLabel:"Privacy and limits",officePrivacyText:"Only send files you are authorised to share. Do not send passwords, banking details, medical records or confidential information.",officeCTA:"Describe the task",
       officeNote:"I do not change figures or facts or add non-existent information. No passwords, banking data or confidential medical records."
     }
   };
