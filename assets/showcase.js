@@ -31,6 +31,9 @@ const briefs=[
 Object.assign(words.ar,{brief:"الهدف والتصميم"});
 Object.assign(words.fr,{brief:"Objectif et approche"});
 Object.assign(words.en,{brief:"Goal and approach"});
+Object.assign(words.ar,{packageNav:"الباقة",packageView:"شاهد الباقة والسعر",packageTitle:"صفحة تعريفية لنشاطك",packageIntro:"باقة محددة لأصحاب المحلات ومقدّمي الخدمات الذين يريدون عرض نشاطهم بوضوح وسهولة التواصل معهم.",pkg1:"صفحة واحدة حتى 6 أقسام",pkg2:"العربية والفرنسية وتصميم متجاوب",pkg3:"معرض صور وأزرار تواصل",pkg4:"جولة تعديل واحدة وتسليم الملفات",pkgScope:"الدومين والاستضافة والمتاجر ولوحات الإدارة خارج الباقة. تُناقش الإضافات قبل الاتفاق.",pkgPriceLabel:"السعر المعلن",pkgCurrency:"دج",pkgTime:"خلال 72 ساعة بعد الاتفاق واستلام المواد اللازمة.",pkgCta:"استفسر عن الباقة عبر واتساب",pkgDetails:"تفاصيل الباقة كاملة ←",pkgMessage:"السلام عليكم، أود الاستفسار عن باقة الصفحة التعريفية بسعر 15,000 دج. طبيعة نشاطي هي "});
+Object.assign(words.fr,{packageNav:"Offre",packageView:"Voir l’offre et le tarif",packageTitle:"Un site vitrine pour votre activité",packageIntro:"Une offre définie pour les commerces et prestataires qui souhaitent présenter leur activité et faciliter le contact.",pkg1:"Une page, jusqu’à 6 sections",pkg2:"Arabe, français et design responsive",pkg3:"Galerie photo et boutons de contact",pkg4:"Une révision et livraison des fichiers",pkgScope:"Domaine, hébergement, boutiques et tableaux de bord sont hors forfait. Les ajouts sont à convenir avant le début.",pkgPriceLabel:"Tarif annoncé",pkgCurrency:"DA",pkgTime:"Sous 72 heures après accord et réception des éléments nécessaires.",pkgCta:"Demander des détails sur WhatsApp",pkgDetails:"Voir tous les détails ←",pkgMessage:"Bonjour, je souhaite des informations sur l’offre de site vitrine à 15 000 DA. Mon activité est "});
+Object.assign(words.en,{packageNav:"Package",packageView:"View package and price",packageTitle:"A website for your business",packageIntro:"A defined package for shops and service providers who want to present their business and make contact easy.",pkg1:"One page, up to 6 sections",pkg2:"Arabic, French and responsive design",pkg3:"Photo gallery and contact buttons",pkg4:"One revision and project files",pkgScope:"Domain, hosting, stores and dashboards are outside the package. Additions are agreed before starting.",pkgPriceLabel:"Listed price",pkgCurrency:"DA",pkgTime:"Within 72 hours after agreement and receipt of the required materials.",pkgCta:"Ask about the package on WhatsApp",pkgDetails:"See full package details →",pkgMessage:"Hello, I would like to ask about the 15,000 DA business website package. My business is "});
 let lang="ar",filter="all",current=null,showAll=false;
 const dialog=document.querySelector("#project-dialog");
 const t=k=>words[lang][k]||k;
@@ -85,6 +88,8 @@ function setLanguage(value){
  document.querySelectorAll("[data-t]").forEach(el=>{const key=el.dataset.t;if(key==="heroTitle")el.innerHTML=t(key);else el.textContent=t(key)});
  document.title=lang==="ar"?"أيوب محمدي | تصميم وتطوير الويب":"Ayoub Mohammedi | Web Studio";
  document.querySelector("#language").value=lang;
+ const packageContact=document.querySelector("[data-package-contact]");
+ if(packageContact)packageContact.href="https://wa.me/213799756985?text="+encodeURIComponent(t("pkgMessage"));
  render();if(dialog.open&&current!==null)show(current);
 }
 document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>{

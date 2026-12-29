@@ -120,3 +120,22 @@ h2{font-size:clamp(30px,3.6vw,52px);line-height:1.3;letter-spacing:-.045em;margi
 #case-features h3{font-size:17px;margin-top:16px}
 #case-features ul{padding-inline-start:23px;margin:7px 0;color:var(--muted);font-size:15px}
 @media(max-width:680px){.hero h1{font-size:clamp(48px,13vw,72px)}.hero-statement{font-size:24px}}
+.package-section{padding-block:clamp(46px,6vw,88px);background:#eeeaf5;border-block:1px solid #ddd6e8}
+.package-layout{display:grid;grid-template-columns:1.2fr .8fr;align-items:stretch;gap:clamp(24px,5vw,80px)}
+.package-intro{align-self:center}
+.package-intro>p{color:var(--muted);font-size:17px;max-width:650px;margin-top:10px}
+.package-list{list-style:none;padding:0;margin:22px 0;display:grid;grid-template-columns:1fr 1fr;gap:11px 18px}
+.package-list li{display:flex;align-items:baseline;gap:9px;font-size:15px;font-weight:650}
+.package-list li:before{content:"✓";color:var(--violet);font-weight:800}
+.package-intro .package-scope{font-size:13px;line-height:1.75}
+.package-price{padding:clamp(22px,3vw,42px);border-radius:24px;color:white;background:linear-gradient(145deg,#332751,#211c34 75%);box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.price-label{color:#d5c8ff;font-size:13px;font-weight:700}
+.price-value{font-family:"Segoe UI",Arial,sans-serif;font-size:clamp(46px,5vw,76px);line-height:1.25;font-weight:800;letter-spacing:-.055em;margin-block:5px}
+.price-value small{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:20px;letter-spacing:0}
+.package-price p{color:#e1dceb;font-size:15px;margin-bottom:19px}
+.package-button{background:#fff;color:#29223c;white-space:normal;text-align:center}
+.package-button:hover{background:#e7dfff}
+.package-detail{font-weight:650;font-size:14px;color:#ddd3f8;margin-top:14px}
+.package-detail:hover{text-decoration:underline}
+@media(max-width:900px){.package-layout{gap:24px}.nav{gap:12px}}
+@media(max-width:680px){.package-layout{grid-template-columns:1fr}.package-list{grid-template-columns:1fr}.package-price{padding:23px}}
