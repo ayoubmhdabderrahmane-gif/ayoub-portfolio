@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="735" viewBox="0 0 420 245"><defs>
+<linearGradient id="room" x2="1" y2="1"><stop stop-color="#ead8c1"/><stop offset="1" stop-color="#b59b7d"/></linearGradient>
+<linearGradient id="sofa" x2=".8" y2="1"><stop stop-color="#e1cdb3"/><stop offset="1" stop-color="#9a795b"/></linearGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#fff4d8"/><stop offset="1" stop-color="#b6c4b1"/></linearGradient>
+<linearGradient id="blue" x2="1" y2="1"><stop stop-color="#d5e9f5"/><stop offset="1" stop-color="#86b3cf"/></linearGradient>
+<linearGradient id="green" x2="1" y2="1"><stop stop-color="#c0d1b2"/><stop offset="1" stop-color="#6c967f"/></linearGradient>
+<linearGradient id="warm" x2="1" y2="1"><stop stop-color="#f6b67f"/><stop offset="1" stop-color="#b65a4e"/></linearGradient>
+<filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs><rect x="0" y="0" width="420" height="245" rx="0" fill="url(#room)" /><path d="M0 174L420 147V245H0Z" fill="#c3ae91" /><path d="M148 120l9 4 -7 90h-8z M246 132l9 -3 9 77h-8z M182 156l9 2 -4 69h-8z" fill="#76553c" /><path d="M147 115Q128 56 160 42Q207 25 245 59L253 125Q205 149 147 115Z" fill="url(#sofa)" /><path d="M144 115Q189 98 252 121L267 143Q221 172 163 151Z" fill="#c29b74" /></svg>
